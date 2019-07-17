@@ -1,8 +1,20 @@
 # Creating a Clean Slate
 
+High-level outline:
+
+1. Clone last year's git repo
+1. Remove assets and data from last year
+1. Convert last year's keynotes into past keynotes
+1. Set conf.yml data to initial state, edit last year's HTML
+1. Configure Google Analytics
+1. Clone the wiki
+1. Set up DNS
+
+## Copy the Repo
+
 1. Visit last year's repo & turn it into a "template" repository
-2. Click the green **Use this template** button beside "Clone or download"
-3. If need be, transfer ownership of the cloned repo to the Code4Lib org
+1. Click the green **Use this template** button beside "Clone or download"
+1. If need be, transfer ownership of the cloned repo to the Code4Lib org
 
 ## User Permissions
 
@@ -31,7 +43,7 @@ Create a "C4LYY Website" [team](https://github.com/orgs/code4lib/teams) e.g. "C4
   3. Move their images from /assets/img/speakers to /assets/img/past-keynotes/
   4. Update their image-src
 
-### Remove
+### Remove data files
 
 - day*\_menu.yml
 - duty\_officer*.yml
@@ -46,12 +58,12 @@ Create a "C4LYY Website" [team](https://github.com/orgs/code4lib/teams) e.g. "C4
 
 testimonials.yml should be left alone.
 
-## 4. Delete unneeded media files
+## Delete unneeded media files
 
 - These often live in assets/img, for instance past year's speaker and sponsor images
 - _Do not_ delete the past-keynotes images, "nopics", "badges", "clockface" or "persistent" directories
 
-## 5. Remove all the presentations and workshops from \_posts
+## Remove all the presentations and workshops from \_posts
 
 - Keynote speaker posts should be in the `/_posts/keynotes/` dir, edit their frontmatter to follow this format:
 
@@ -66,7 +78,7 @@ categories: past-keynote
 - Note that "speakers" plural property is changed to "speaker"
 - _Do not_ remove the _keynotes_ or _examples_ dirs or their contents
 
-## 6. Comment out or delete content from html file
+## Comment out or delete content from HTML files
 
 Excluding "assets" and any "\_*" dirs, work through all of the other directories and files. Either comment out or remove information that is no longer valid. In particular, these files tend to need year-to-year edits:
 
@@ -75,17 +87,17 @@ Excluding "assets" and any "\_*" dirs, work through all of the other directories
 - almost everything under general-info/
 - conduct/index.html
 
-## 7. Create a new Google Analytics property & add new web committee members
+## Create a new Google Analytics property & add new web committee members
 
-- ensure you're a member of the **Code4Lib Website Working Group** in Google Analytics
-- create a new property named "YYYY Conference" with the URL format of yyyy.code4lib.org
-- update the tracking code in "_includes/analytics.html" with the new property's ID (e.g. the `ga('create', 'UA-12345678-9', 'auto');` line)
+- ensure you're a member of the **Code4Lib Website Working Group** in Google Analytics (reach out to the past year's Website Group chair if you're not, they should be able to help)
+- create a new property named "YYYY Conference" with the URL format of https://yyyy.code4lib.org
+- update the tracking code in "\_includes/analytics.html" with the new property's ID (e.g. the `ga('create', 'UA-12345678-9', 'auto');` line)
 - add any new members of the website group to the analytics account under the **User Management** section
   + they need to have Google-related emails :(
   + give everyone read & analyze, edit, collaborate permissions
   + adding user's to the web _property_ rather than the root of the group might make the most sense
 
-## 8. Migrate last year's GitHub wiki from one repository to another
+## Migrate last year's GitHub wiki from one repository to another
 
 First, create the wiki in the new repository by visiting it and creating an index page. Then, download the git repos behind both wikis and copy of the files of last year into this year. Here's the process on the command line:
 
@@ -101,9 +113,9 @@ git add .
 git commit -m 'copy wiki from last year'
 git push
 ```
-Note that a lot of the internal links within the wiki (e.g. in the \_Sidebar.md menu) will still reference the last year's URL and so will need to be updated. A search-and-replace of the old URL for the new should do it.
+Note that a lot of the internal links within the wiki (e.g. in the \_Sidebar.md menu) will still reference the last year's URL and so will need to be updated. A search-and-replace of the old "yyyy.code4lib" URL for the new should do it.
 
 ## 9. Setup the CNAME
 
-1. Ask whomever stewards the code4lib.org domain to setup the conference year's subdomain (this has been Oregon St University in the past but will change)
+1. Ask whomever stewards the code4lib.org domain to setup the conference year's subdomain (usually Ryan Wick of Oregon State)
 2. Once the domain has been set up, in the repo's GitHub settings go to **Options** > **GitHub Pages** > **Custom domain** and then enter the domain
