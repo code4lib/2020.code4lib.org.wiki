@@ -2,7 +2,7 @@ Steps for transferring data to the Website Working Group:
 
 - Create an issue in [this repository](../issues) describing the data you're providing & how it should be used
 - Create a Google Drive folder containing the assets you wish to transfer
-- Share the folder with either the [#conference-website](https://code4lib.slack.com/?redir=%2Fmessages%2Fconference-website) Slack channel, or the chair and co-chair of the Website Working Group (see [the wiki](https://wiki.code4lib.org/Code4Lib_2019_Conference_Committees#Website_Working_Group)) giving them edit access
+- Share the folder with either the [#conference-website](https://code4lib.slack.com/?redir=%2Fmessages%2Fconference-website) Slack channel, or the chair and co-chair of the Website Working Group (see [the wiki](https://wiki.code4lib.org/Code4Lib_2020_Conference_Committees#Website_Working_Group)) giving them edit access
 
 If you're uncertain of the format we're expecting your data to be in or when we'll need your data, please contact us! Opening an issue, chatting in [#conference-website](https://code4lib.slack.com/?redir=%2Fmessages%2Fconference-website) Slack channel, and contacting either the chair or co-chair are all great.
 
