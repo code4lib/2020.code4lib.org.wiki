@@ -3,7 +3,7 @@
 ### Website Workflows
 
 1. [Clean Slate](https://github.com/code4lib/2020.code4lib.org/wiki/Clean-Slate)
-1. [Testing Changes](https://github.com/code4lib/2020.code4lib.org/wiki/Testing-Changes]
+1. [Testing Changes](https://github.com/code4lib/2020.code4lib.org/wiki/Testing-Changes)
 1. [Conference Talks](https://github.com/code4lib/2020.code4lib.org/wiki/Conference-Talks)
 1. [Preconference Workshops](https://github.com/code4lib/2020.code4lib.org/wiki/Preconference-Workshops)
 1. [Speakers](https://github.com/code4lib/2020.code4lib.org/wiki/Speakers)
