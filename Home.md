@@ -11,6 +11,7 @@
 1. [Adding Posters](https://github.com/code4lib/2020.code4lib.org/wiki/Adding-Posters)
 1. [Conference Schedule](https://github.com/code4lib/2020.code4lib.org/wiki/Conference-Schedule)
 1. [CSS](https://github.com/code4lib/2020.code4lib.org/wiki/CSS)
+1. [Donation Thermometer](https://github.com/code4lib/2020.code4lib.org/wiki/Donation-Thermometer)
 
 # Website Data
 
