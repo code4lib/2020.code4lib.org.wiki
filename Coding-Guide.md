@@ -2,7 +2,7 @@
 
 ## Headings
 
-When editing template files, pay attention to the header hierarchy. You should view all rendered pages that include the template to ensure they have a property hierarchy; you cannot necessarily assume that the fragment you're working on starts at a particular level. For instance, the HTML files under general-info/venues/ all start at `<h2>` because they appear together on a page https://2020.code4lib.org/general-info/venues/ with its own `<h1> Venues</h1>`.
+When editing template files, pay attention to the header hierarchy. You should view all rendered pages that include the template to ensure they have a property hierarchy; you cannot necessarily assume that the fragment you're working on starts at a particular level. For instance, the HTML files under general-info/venues/ all start at `<h2>` because they appear together on a page https://2020.code4lib.org/general-info/venues/ with its own `<h1>Venues</h1>`.
 
 In some instances, fragments are used in multiple locations where the hierarchy outside them differs, e.g. _includes/homepage/pre_conference.html is included both on the home page after an `<h2>` and on /schedule/timeline.html after an `<h1>`. We are still highlighting these problems and determining a way to address them.
 
@@ -15,6 +15,8 @@ When using data, never assume that it will be filled out. At the start of the ye
 Prefer Liquid `{% comment %} blah blah blah {% endcomment %}` comments over HTML `<!-- blah blah -->` comments because they aren't written into the HTML of the static site.
 
 Indent four spaces whenever entering a new block-level (header, section, div, p) tag or a Liquid statement such as a loop or `if` condition. Feel free to indent inline-level tags if it helps with readability.
+
+Images have alt text. Form inputs have labels. Be accessible!
 
 ## SASS & CSS
 
