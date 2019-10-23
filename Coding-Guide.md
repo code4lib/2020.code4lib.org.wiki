@@ -16,7 +16,9 @@ Prefer Liquid `{% comment %} blah blah blah {% endcomment %}` comments over HTML
 
 Indent four spaces whenever entering a new block-level (header, section, div, p) tag or a Liquid statement such as a loop or `if` condition. Feel free to indent inline-level tags if it helps with readability.
 
-Images have alt text. Form inputs have labels. Be accessible!
+Images have alt text. Form inputs have labels. Be accessible! We run accessibility tools over our pages to catch errors.
+
+Use [Bootstrap](https://getbootstrap.com/docs/3.4/) classes frequently. Top, block-level elements of your HTML likely need some kind of Bootstrap layout class (e.g. `col-xs-12`, `col-md-6`) to handle layout across various device screen sizes.
 
 ## SASS & CSS
 
@@ -32,6 +34,8 @@ Avoid ID selectors because of their specificity causes problems. In general, all
 
 SASS is your friend! Use nested selectors, mixins, functions, variables to your heart's content. Most of these are powerful tools for organizing code and managing complexity/consistency.
 
+Don't write new styles if you can use Bootstrap! We have Bootstrap 3 on the site and it provides numerous useful classes for layout and basic styling.
+
 ## JavaScript
 
 JS goes in /assets/js/ where there is one monolithic main.js included on every page and smaller files for specific functionality (search) or content that needs extra code (donation thermometer).
@@ -44,7 +48,7 @@ jQuery(document).ready(function($){
 });
 ```
 
-We use JavaScript pretty sparingly and should try to keep it that way, or else develop better workflows around code management like we have for SASS. Right now most code is lumped into a single assets/js/main.js file.
+We use JavaScript pretty sparingly and should try to keep it that way, or else develop better workflows around code management like we have for SASS. Lumping all our various code into one un-minified main.js is not sustainable.
 
 As with SASS, follow common JS best practices. [JSHint](https://jshint.com/) or similar (ESlint) is your friend. Don't make global variables.
 
@@ -52,7 +56,7 @@ Indent four spaces. Indent whenever entering a new block of code: if condition, 
 
 Modern ES6 JavaScript (`let`, `const`, arrow functions, new Array methods, default parameter values) is acceptable. Analytics show that our visitors use modern browsers that support ES6 and these features are also just generally widely supported by now.
 
-You can use Jekyll site variables (e.g. `var year = {{ site.data.conf.year }}`) in SASS or JS files but your file must begin with two lines of three hyphens each to tell Jekyll that it needs to not treat the file as merely static and process it:
+You can use Jekyll site variables (e.g. `let year = {{ site.data.conf.year }}`) in SASS or JS files but your file must begin with two lines of three hyphens each to tell Jekyll that it needs to not treat the file as merely static and process it:
 
 ```
 ---
