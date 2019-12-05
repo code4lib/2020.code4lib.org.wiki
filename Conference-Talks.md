@@ -21,7 +21,7 @@ In `_data/conf`:
 
 # 2. Publishing Proposals
 1. Download the response sheet as a CSV
-2. Use [FromSheetsToJekyll](http://queryluke.github.io/fromSheetsToJekyll/) to create a jekyll data file
+2. Use [FromSheetsToJekyll](https://phette23.github.io/fromSheetsToJekyll/) to create a jekyll data file
   * Instructions are provided on the site. You want to check "included" on items you want to include in the data file
   * Check "Text?" on Abstracts and Titles
   * You'll want some sort of identifier. We've used the Timestamp in the past. Check "Slugify?" for this value
@@ -53,7 +53,7 @@ You may have to do some convoluted things in the Program Talks spreadsheet to ge
 
 ## Convert sheet to _post files
 
-use [FromSheetsToJekyll](http://queryluke.github.io/fromSheetsToJekyll/)
+use [FromSheetsToJekyll](https://phette23.github.io/fromSheetsToJekyll/)
 
 Select **Templates** from the three options. You can use these settings for the frontmatter
 
