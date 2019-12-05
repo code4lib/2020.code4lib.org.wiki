@@ -8,12 +8,12 @@
 ## Create Proposal Form
 Form Fields
 * Title
-* Absctract
+* Abstract
 * Length / Time of Day (All Day, Half day-AM, Half day-PM, Half day-no preference)
 * Speaker Name
 * Speaker Affiliation (optional)
 * Speaker Email
-*(repeat Name/Affiliation/Email for speaker 2-5)*
+* (epeat Name/Affiliation/Email for speaker 2-5)*
 
 ## Open Proposal Submissions
 In `_data/conf`:
@@ -22,7 +22,7 @@ In `_data/conf`:
 
 # 2. Publishing Proposals
 1. Download the response sheet as a CSV
-2. Use [FromSheetsToJekyll](http://queryluke.github.io/fromSheetsToJekyll/) to create a jekyll data file
+2. Use [FromSheetsToJekyll](https://phette23.github.io/fromSheetsToJekyll/) to create a jekyll data file
   * Instructions are provided on the site. You want to check "included" on items you want to include in the data file
   * Check "Text?" on Abstracts and Titles
   * You'll want some sort of identifier. We've used the Timestamp in the past. Check "Slugify?" for this value
@@ -38,7 +38,7 @@ In `_data/conf`:
 # 4. Publish Selected Workshops
 
 1. Download the selected workshops data as a CSV. You will want columns for: location, room, time (am, pm, or "full" for full day), start time, end time, speakers, title, and description.
-2. Use [FromSheetsToJekyll](http://queryluke.github.io/fromSheetsToJekyll/) to create a jekyll data file
+2. Use [FromSheetsToJekyll](https://phette23.github.io/fromSheetsToJekyll/) to create a Jekyll data file
   * upload the CSV and select **Templates**
   * in the frontmatter section, fill in static values (e.g. `type: workshop`) and each CSV column using the instructions on the page
   * set the page title to the name of the workshop
