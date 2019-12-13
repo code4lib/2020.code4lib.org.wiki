@@ -3,6 +3,6 @@ The conference site repo includes sample data so we can test the impact of chang
 - copy all missing data files into _data, e.g. `cp _data/example/* _data`
 - tell Jekyll to build the draft posts, `bundle exec jekyll serve --drafts`
 - often you need to edit _data/conf.yml to see different sections of the site
-  + setting `program-nav-links: true` makes the "schedule" link in the main nav change
+  + setting `have-schedule: true` makes the "schedule" link in the main nav change
   + `homepage-display: peri` lets you test the home page display during the conference
   + any particular `show: false` toggle that might be relevant can be flipped on
