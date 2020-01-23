@@ -26,6 +26,7 @@ Settings are as follows:
   * Seconds
     * Colour: Transparent
     * All other settings @ default
- 
+
+Then *download as PNG* and name the file "HH.MM.png" e.g. "11:35.png".
  
 Note: For transparent, click on the color selection box (where you would enter the hex code) and drag the opacity slider all the way down.
