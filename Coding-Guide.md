@@ -1,10 +1,10 @@
 **Golden rule**: make your code look similar to what's around it. This project touches on a lot (YAML data, SASS/CSS, JavaScript, HTML & Liquid templates, Markdown posts, etc) so it's hard to elaborate every single formatting nuance but we can always mimic what already exists.
 
-[Headings](https://github.com/code4lib/2020.code4lib.org/wiki/Coding-Guide#headings)
-[HTML/Liquid Templates](https://github.com/code4lib/2020.code4lib.org/wiki/Coding-Guide#html--liquid-templates)
-[SASS & CSS](https://github.com/code4lib/2020.code4lib.org/wiki/Coding-Guide#sass--css)
-[Accessibility](https://github.com/code4lib/2020.code4lib.org/wiki/Coding-Guide#accessibility)
-[JavaScript](https://github.com/code4lib/2020.code4lib.org/wiki/Coding-Guide#javascript)
+- [Headings](https://github.com/code4lib/2020.code4lib.org/wiki/Coding-Guide#headings)
+- [HTML/Liquid Templates](https://github.com/code4lib/2020.code4lib.org/wiki/Coding-Guide#html--liquid-templates)
+- [SASS & CSS](https://github.com/code4lib/2020.code4lib.org/wiki/Coding-Guide#sass--css)
+- [Accessibility](https://github.com/code4lib/2020.code4lib.org/wiki/Coding-Guide#accessibility)
+- [JavaScript](https://github.com/code4lib/2020.code4lib.org/wiki/Coding-Guide#javascript)
 
 ## Headings
 
