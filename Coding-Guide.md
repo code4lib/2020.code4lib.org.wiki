@@ -36,6 +36,24 @@ SASS is your friend! Use nested selectors, mixins, functions, variables to your 
 
 Don't write new styles if you can use Bootstrap! We have Bootstrap 3 on the site and it provides numerous useful classes for layout and basic styling.
 
+## Accessibility
+
+Code4Lib takes accessibility very seriously; there are usually multiple talks on the topic at the conference. We really want the website to live up to our community's standards. There have already been some tips in other sections but here are several general rules to keep in mind:
+
+- content images should have `alt` text
+- iframes should have descriptive `title` attributes
+- foreground/background colors should have sufficient contrast, factoring in common color blindnesses
+- utilize a "screenreader only" CSS class (`sr-only` in Bootstrap) to expose otherwise hidden content to screenreaders (see the Newcomer Dinner restaurant table, for instance—visual users get a tooltip while screenreaders get the same text in a `span.sr-only`)
+- use [ARIA](https://www.w3.org/TR/html-aria/) roles and attributes, these are particularly needed when an element  does something outside its traditional HTML semantics, such as when an `a` is used as a button (`role=button`) or a form is specifically for searching (`role=search`)
+- all form `input`s should have `label`s
+- you should be able to navigate content using only the keyboard
+
+There are many accessibility audit tools that aid us in identifying potential issues. The [Chrome Developer Tools](https://developers.google.com/web/tools/chrome-devtools/accessibility/reference) and [WAVE](http://wave.webaim.org/) are two popular, powerful ones. These will not catch every issue but are pretty great at noticing certain things, such as when the above rules are violated, color contrasts are insufficient, and header hierarchies aren't followed.
+
+![Chrome Dev Tools 100% accessibility audit](https://i.imgur.com/2UVXOgL.png)
+
+_Screenshot of us passing the Chrome dev tools accessibility audit._
+
 ## JavaScript
 
 JS goes in /assets/js/ where there is one monolithic main.js included on every page and smaller files for specific functionality (search) or content that needs extra code (donation thermometer).
