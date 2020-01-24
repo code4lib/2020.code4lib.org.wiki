@@ -1,5 +1,11 @@
 **Golden rule**: make your code look similar to what's around it. This project touches on a lot (YAML data, SASS/CSS, JavaScript, HTML & Liquid templates, Markdown posts, etc) so it's hard to elaborate every single formatting nuance but we can always mimic what already exists.
 
+[Headings](https://github.com/code4lib/2020.code4lib.org/wiki/Coding-Guide#headings)
+[HTML/Liquid Templates](https://github.com/code4lib/2020.code4lib.org/wiki/Coding-Guide#html--liquid-templates)
+[SASS & CSS](https://github.com/code4lib/2020.code4lib.org/wiki/Coding-Guide#sass--css)
+[Accessibility](https://github.com/code4lib/2020.code4lib.org/wiki/Coding-Guide#accessibility)
+[JavaScript](https://github.com/code4lib/2020.code4lib.org/wiki/Coding-Guide#javascript)
+
 ## Headings
 
 When editing template files, pay attention to the header hierarchy. You should view all rendered pages that include the template to ensure they have a property hierarchy; you cannot necessarily assume that the fragment you're working on starts at a particular level. For instance, the HTML files under general-info/venues/ all start at `<h2>` because they appear together on a page https://2020.code4lib.org/general-info/venues/ with its own `<h1>Venues</h1>`.
@@ -7,6 +13,8 @@ When editing template files, pay attention to the header hierarchy. You should v
 In some instances, fragments are used in multiple locations where the hierarchy outside them differs, e.g. _includes/homepage/pre_conference.html is included both on the home page after an `<h2>` and on /schedule/timeline.html after an `<h1>`. We are still highlighting these problems and determining a way to address them.
 
 ## HTML / Liquid templates
+
+If you're unfamiliar with Jekyll and its use of Liquid templates, you can read [the Liquid documentation](https://shopify.github.io/liquid/) and [the list of filters and tags](https://jekyllrb.com/docs/liquid/) that Jekyll provides.
 
 When possible, use a `site.data` variable instead of writing out content. If a variable does not exist, consider creating one. If it's not clear where it should be created, default to our main configuration file, _data/conf.yml.
 
