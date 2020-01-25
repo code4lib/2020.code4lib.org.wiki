@@ -48,7 +48,7 @@ Don't write new styles if you can use Bootstrap! We have Bootstrap 3 on the site
 
 Code4Lib takes accessibility very seriously; there are usually multiple talks on the topic at the conference. We really want the website to live up to our community's standards. There have already been some tips in other sections but here are several general rules to keep in mind:
 
-- content images should have `alt` text
+- content images should have `alt` text; if the image is decorative, use empty alt text (e.g. `alt=""`)
 - iframes should have descriptive `title` attributes
 - foreground/background colors should have sufficient contrast, factoring in common color blindnesses
 - utilize a "screenreader only" CSS class (`sr-only` in Bootstrap) to expose otherwise hidden content to screenreaders (see the Newcomer Dinner restaurant table, for instance—visual users get a tooltip while screenreaders get the same text in a `span.sr-only`)
@@ -64,7 +64,7 @@ _Screenshot of us passing the Chrome dev tools accessibility audit._
 
 ## JavaScript
 
-JS goes in /assets/js/ where there is one monolithic main.js included on every page and smaller files for specific functionality (search) or content that needs extra code (donation thermometer).
+JS goes in /assets/js/ where there is one monolithic main.js included on every page and smaller files for specific functionality (search) or content that needs extra code (e.g. the donation thermometer).
 
 We have jQuery available on the site. If you want to use it, it's typically good advice to put everything inside a handler that ensures the definition of the `$` variable and runs on document load:
 
