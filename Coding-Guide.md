@@ -48,7 +48,7 @@ Don't write new styles if you can use Bootstrap! We have Bootstrap 3 on the site
 
 Code4Lib takes accessibility very seriously; there are usually multiple talks on the topic at the conference. We really want the website to live up to our community's standards. There have already been some tips in other sections but here are several general rules to keep in mind:
 
-- content images should have `alt` text; if the image is decorative, use empty alt text (e.g. `alt=""`)
+- content images should have `alt` text; if the image is decorative, use empty alt text (e.g. `alt=""`) - this means that a screenreader will ignore the image
 - iframes should have descriptive `title` attributes
 - foreground/background colors should have sufficient contrast, factoring in common color blindnesses
 - utilize a "screenreader only" CSS class (`sr-only` in Bootstrap) to expose otherwise hidden content to screenreaders (see the Newcomer Dinner restaurant table, for instance—visual users get a tooltip while screenreaders get the same text in a `span.sr-only`)
