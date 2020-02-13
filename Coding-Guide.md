@@ -8,7 +8,9 @@
 
 ## Headings
 
-When editing template files, pay attention to the header hierarchy. You should view all rendered pages that include the template to ensure they have a property hierarchy; you cannot necessarily assume that the fragment you're working on starts at a particular level. For instance, the HTML files under general-info/venues/ all start at `<h2>` because they appear together on a page https://2020.code4lib.org/general-info/venues/ with its own `<h1>Venues</h1>`.
+When editing template files, pay attention to the header hierarchy. Every page should have a single `<h1>` and no levels should be skipped: beneath the h1 is h2, under them is h3, etc. If you want headers to display at a different size than their level, Bootstrap has handy classes like `.h2`. For instance, `<h2 class="h4">` will be an h2 in the header hierarchy but display as the much smaller h4.
+
+You should view all rendered pages that include the template to ensure they have a property hierarchy; you cannot necessarily assume that the fragment you're working on starts at a particular level. For instance, the HTML files under general-info/venues/ all start at `<h2>` because they appear together on a page https://2020.code4lib.org/general-info/venues/ with its own `<h1>Venues</h1>`.
 
 In some instances, fragments are used in multiple locations where the hierarchy outside them differs, e.g. _includes/homepage/pre_conference.html is included both on the home page after an `<h2>` and on /schedule/timeline.html after an `<h1>`. We are still highlighting these problems and determining a way to address them.
 
@@ -88,3 +90,12 @@ You can use Jekyll site variables (e.g. `let year = {{ site.data.conf.year }}`) 
 ---
 ---
 ```
+
+## References & Links
+
+- [A11y checklist](https://a11yproject.com/checklist/)
+- [Bootstrap](https://getbootstrap.com/docs/3.4/css/) (NOTE: this is for Bootstrap 3! When we update to 4 we will need to update it)
+- [Chrome accessibility audit](https://developers.google.com/web/tools/chrome-devtools/accessibility/reference)
+- [Jekyll's Liquid template language](https://jekyllrb.com/docs/liquid/)
+- [SASS](https://sass-lang.com/guide)
+- [WAVE](https://wave.webaim.org/) & [WAVE Chrome extension](https://chrome.google.com/webstore/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh)
